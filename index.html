@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>잘 가 💖</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floaties" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a href="#top" class="nav-logo" aria-label="Back to top">🐾</a>
+    <a href="#memories">Memories</a>
+    <a href="#playlist" id="nav-playlist">Playlist</a>
+    <a href="#messages">Messages</a>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <p class="kicker">보고 싶을 거야 · <em>I'll miss you</em></p>
+    <h1 class="hero-title"><span class="ko">잘 가,</span> <span id="friend-name">Bestie</span>!</h1>
+    <p class="hero-sub" id="hero-sub"></p>
+
+    <div class="cat-wrap">
+      <div class="speech" id="speech" aria-live="polite">야옹!</div>
+      <button class="cat" id="cat" type="button" aria-label="Pet the cat">
+        <svg viewBox="0 0 200 210" role="img" aria-hidden="true">
+          <!-- tail -->
+          <g class="tail">
+            <path d="M150 170 C 190 165, 195 120, 175 100" fill="none" stroke="#1f1a24" stroke-width="16" stroke-linecap="round"/>
+            <path d="M178 104 C 182 110, 183 98, 175 100" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+          </g>
+          <!-- body -->
+          <ellipse cx="100" cy="158" rx="56" ry="44" fill="#1f1a24"/>
+          <ellipse cx="100" cy="165" rx="28" ry="34" fill="#fff"/>
+          <ellipse cx="78" cy="198" rx="15" ry="9" fill="#fff"/>
+          <ellipse cx="122" cy="198" rx="15" ry="9" fill="#fff"/>
+          <!-- ears -->
+          <polygon points="56,66 60,18 94,46" fill="#1f1a24"/>
+          <polygon points="144,66 140,18 106,46" fill="#1f1a24"/>
+          <polygon points="64,56 66,32 84,48" fill="#ffb3cf"/>
+          <polygon points="136,56 134,32 116,48" fill="#ffb3cf"/>
+          <!-- head -->
+          <circle cx="100" cy="88" r="50" fill="#1f1a24"/>
+          <!-- white blaze -->
+          <path d="M100 56 C 90 74, 70 92, 72 112 C 74 132, 126 132, 128 112 C 130 92, 110 74, 100 56 Z" fill="#fff"/>
+          <!-- eyes -->
+          <g class="eye"><ellipse cx="76" cy="86" rx="9" ry="11" fill="#c9e86a"/><ellipse cx="76" cy="87" rx="3.5" ry="8" fill="#1f1a24"/><circle cx="79" cy="82" r="2.4" fill="#fff"/></g>
+          <g class="eye"><ellipse cx="124" cy="86" rx="9" ry="11" fill="#c9e86a"/><ellipse cx="124" cy="87" rx="3.5" ry="8" fill="#1f1a24"/><circle cx="127" cy="82" r="2.4" fill="#fff"/></g>
+          <!-- blush -->
+          <ellipse cx="84" cy="112" rx="7" ry="4" fill="#ffb3cf" opacity=".8"/>
+          <ellipse cx="116" cy="112" rx="7" ry="4" fill="#ffb3cf" opacity=".8"/>
+          <!-- nose + mouth -->
+          <path d="M94 101 L106 101 L100 108 Z" fill="#ff8fb5"/>
+          <path d="M100 108 q -5 7 -11 2 M100 108 q 5 7 11 2" fill="none" stroke="#3a3040" stroke-width="2.2" stroke-linecap="round"/>
+          <!-- whiskers -->
+          <g stroke="#d9d2de" stroke-width="2" stroke-linecap="round">
+            <line x1="62" y1="104" x2="30" y2="98"/><line x1="62" y1="110" x2="30" y2="112"/>
+            <line x1="138" y1="104" x2="170" y2="98"/><line x1="138" y1="110" x2="170" y2="112"/>
+          </g>
+          <!-- bow -->
+          <g transform="translate(136 40) rotate(20)">
+            <path d="M0 0 L-14 -9 L-14 9 Z M0 0 L14 -9 L14 9 Z" fill="#ff8fc1"/>
+            <circle r="4" fill="#ff5fa2"/>
+          </g>
+        </svg>
+      </button>
+      <p class="cat-name">psst… pet <span id="cat-name">Mochi</span></p>
+    </div>
+
+    <div class="route" aria-label="Moving route">
+      <span class="route-end">📍 <span id="from-place">Home</span></span>
+      <span class="route-line"><span class="plane">✈︎</span></span>
+      <span class="route-end"><span id="moving-to">Texas</span> ⭐</span>
+    </div>
+
+    <a class="btn" href="#messages">Leave her a message 💌</a>
+  </header>
+
+  <main>
+    <!-- ============ MEMORIES ============ -->
+    <section class="section" id="memories">
+      <div class="section-head">
+        <span class="label">추억 · memories</span>
+        <h2>Our favorite moments</h2>
+        <p>Tap a photo to see it bigger.</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- ============ PLAYLIST ============ -->
+    <section class="section" id="playlist">
+      <div class="section-head">
+        <span class="label">♪ 플레이리스트</span>
+        <h2> Songs that reminds us of you</h2>
+        <p>For the long drive to <span class="moving-to">Texas</span>.</p>
+      </div>
+      <ol class="playlist" id="playlist-list"></ol>
+    </section>
+
+    <!-- ============ GUESTBOOK ============ -->
+    <section class="section" id="messages">
+      <div class="section-head">
+        <span class="label">💌 편지</span>
+        <h2>Write her a farewell note</h2>
+        <p>Your message shows up on the board below for everyone to see.</p>
+      </div>
+
+      <form class="note-form" id="note-form" autocomplete="off">
+        <div class="preview-banner" id="preview-banner" hidden>
+          Preview mode: messages only save in this browser until the database is connected (see README).
+        </div>
+        <label class="field">
+          <span>Your name</span>
+          <input type="text" id="f-name" maxlength="40" required placeholder="e.g. Jess" />
+        </label>
+        <label class="field">
+          <span>Your message</span>
+          <textarea id="f-msg" maxlength="500" rows="4" required placeholder="Remember when…"></textarea>
+          <small class="counter"><span id="count">0</span>/500</small>
+        </label>
+        <fieldset class="stickers">
+          <legend>Pick a sticker</legend>
+          <label><input type="radio" name="sticker" value="🐱" checked /><span>🐱</span></label>
+          <label><input type="radio" name="sticker" value="💖" /><span>💖</span></label>
+          <label><input type="radio" name="sticker" value="🎤" /><span>🎤</span></label>
+          <label><input type="radio" name="sticker" value="⭐" /><span>⭐</span></label>
+          <label><input type="radio" name="sticker" value="🌵" /><span>🌵</span></label>
+          <label><input type="radio" name="sticker" value="🤠" /><span>🤠</span></label>
+          <label><input type="radio" name="sticker" value="🫶" /><span>🫶</span></label>
+        </fieldset>
+        <button class="btn" type="submit" id="f-submit">Stick it on the board ✨</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+
+      <div class="board" id="board"></div>
+      <p class="board-empty" id="board-empty" hidden>No notes yet. Be the first! 🐾</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="paws" aria-hidden="true">🐾 🐾 🐾</p>
+    <p>Made with 💖 by <span id="from-group">the whole crew</span> · 화이팅!</p>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <img id="lightbox-img" alt="" />
+    <p id="lightbox-cap"></p>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
